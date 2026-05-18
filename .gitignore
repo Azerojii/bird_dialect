@@ -1,0 +1,22 @@
+bird_dialect_atlas_spec.md
+
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ML artifacts
+checkpoints/
+data/raw/
+data/processed/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db

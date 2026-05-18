@@ -1,0 +1,32 @@
+{
+  "San Francisco Bay": {
+    "description": "The San Francisco Bay dialect is one of the most studied sparrow dialects in North America. Birds here sing with a distinctive buzzy trill that differs sharply from neighboring populations just a few miles away, showcasing how geographic barriers like the Bay itself drive dialect divergence.",
+    "habitat": "Coastal scrub, salt marshes, and chaparral surrounding the San Francisco Bay",
+    "funFact": "Young male sparrows in this region learn their dialect from neighboring adults within the first 50 days of life — they can never fully acquire a new dialect after this critical period.",
+    "range": "San Francisco Bay Area, CA (37.0°N–38.5°N, 121.5°W–123.0°W)"
+  },
+  "Central California Coast": {
+    "description": "Stretching along the rugged Big Sur coastline, the Central California Coast dialect features a longer, more melodic introductory whistle compared to Bay Area birds. The isolation provided by the Santa Lucia Mountains has allowed this population to develop its own distinctive song traditions.",
+    "habitat": "Coastal sage scrub, maritime chaparral, and grassy headlands along Highway 1",
+    "funFact": "This dialect zone is remarkably stable — recordings from the 1960s and today show the same song structure, suggesting cultural transmission has been nearly perfect across 60+ years.",
+    "range": "Central California Coast (34.5°N–37.0°N, 120.0°W–122.5°W)"
+  },
+  "Pacific Northwest": {
+    "description": "Pacific Northwest white-crowned sparrows breed at higher elevations and latitudes, giving rise to a crisper, higher-pitched dialect with more distinct note boundaries. The abundant rainfall and dense forest create an acoustic environment that shapes how songs propagate and are perceived.",
+    "habitat": "Coniferous forest edges, alpine meadows, and coastal scrub from Oregon to British Columbia",
+    "funFact": "Pacific Northwest birds are migratory and return to the exact same territory year after year — allowing the same individual to reinforce the local dialect across multiple breeding seasons.",
+    "range": "Pacific Northwest (45.0°N–49.0°N, 121.0°W–124.0°W)"
+  },
+  "Southern California": {
+    "description": "Southern California's white-crowned sparrows inhabit a fragmented mosaic of urban parks, chaparral, and coastal scrub. Their dialect is notably faster-paced than northern populations, and song complexity varies significantly between urban and rural environments, likely influenced by background noise levels.",
+    "habitat": "Coastal sage scrub, urban parks, and chaparral from Los Angeles to San Diego",
+    "funFact": "Studies show that urban Southern California birds have shifted their song frequencies upward over recent decades, singing higher notes to be heard above city traffic noise — a remarkable example of cultural evolution.",
+    "range": "Southern California (32.5°N–34.5°N, 116.0°W–120.0°W)"
+  },
+  "Rocky Mountain": {
+    "description": "Rocky Mountain white-crowned sparrows occupy high-elevation sagebrush and alpine zones, singing in thin mountain air that transmits sound differently than coastal environments. Their songs tend to have longer inter-note intervals and are often slower and more deliberate than coastal counterparts.",
+    "habitat": "Sagebrush steppe, subalpine meadows, and timberline habitat in the Rocky Mountains",
+    "funFact": "At elevations above 10,000 feet, these birds must sing louder to compensate for lower air density. Some populations show dialect boundaries that precisely follow mountain ridgelines — natural sound barriers frozen in song.",
+    "range": "Rocky Mountains (37.0°N–45.0°N, 104.0°W–112.0°W)"
+  }
+}

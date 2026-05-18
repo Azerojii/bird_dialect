@@ -1,0 +1,204 @@
+{
+  "samples": [
+    {
+      "filename": "san_francisco_bay_1.mp3",
+      "region": "San Francisco Bay",
+      "xc_id": "XC001",
+      "recorder": "Sample Recording",
+      "location": "Point Reyes, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "san_francisco_bay_2.mp3",
+      "region": "San Francisco Bay",
+      "xc_id": "XC002",
+      "recorder": "Sample Recording",
+      "location": "Marin Headlands, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "san_francisco_bay_3.mp3",
+      "region": "San Francisco Bay",
+      "xc_id": "XC003",
+      "recorder": "Sample Recording",
+      "location": "Tilden Park, CA",
+      "quality": "B"
+    },
+    {
+      "filename": "san_francisco_bay_4.mp3",
+      "region": "San Francisco Bay",
+      "xc_id": "XC004",
+      "recorder": "Sample Recording",
+      "location": "Crissy Field, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "san_francisco_bay_5.mp3",
+      "region": "San Francisco Bay",
+      "xc_id": "XC005",
+      "recorder": "Sample Recording",
+      "location": "Bolinas Lagoon, CA",
+      "quality": "B"
+    },
+    {
+      "filename": "central_california_coast_1.mp3",
+      "region": "Central California Coast",
+      "xc_id": "XC011",
+      "recorder": "Sample Recording",
+      "location": "Big Sur, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "central_california_coast_2.mp3",
+      "region": "Central California Coast",
+      "xc_id": "XC012",
+      "recorder": "Sample Recording",
+      "location": "Morro Bay, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "central_california_coast_3.mp3",
+      "region": "Central California Coast",
+      "xc_id": "XC013",
+      "recorder": "Sample Recording",
+      "location": "Santa Cruz, CA",
+      "quality": "B"
+    },
+    {
+      "filename": "central_california_coast_4.mp3",
+      "region": "Central California Coast",
+      "xc_id": "XC014",
+      "recorder": "Sample Recording",
+      "location": "Carmel Valley, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "central_california_coast_5.mp3",
+      "region": "Central California Coast",
+      "xc_id": "XC015",
+      "recorder": "Sample Recording",
+      "location": "Cambria, CA",
+      "quality": "B"
+    },
+    {
+      "filename": "pacific_northwest_1.mp3",
+      "region": "Pacific Northwest",
+      "xc_id": "XC021",
+      "recorder": "Sample Recording",
+      "location": "Olympic Peninsula, WA",
+      "quality": "A"
+    },
+    {
+      "filename": "pacific_northwest_2.mp3",
+      "region": "Pacific Northwest",
+      "xc_id": "XC022",
+      "recorder": "Sample Recording",
+      "location": "Mount Rainier, WA",
+      "quality": "A"
+    },
+    {
+      "filename": "pacific_northwest_3.mp3",
+      "region": "Pacific Northwest",
+      "xc_id": "XC023",
+      "recorder": "Sample Recording",
+      "location": "Columbia River Gorge, OR",
+      "quality": "B"
+    },
+    {
+      "filename": "pacific_northwest_4.mp3",
+      "region": "Pacific Northwest",
+      "xc_id": "XC024",
+      "recorder": "Sample Recording",
+      "location": "Puget Sound, WA",
+      "quality": "A"
+    },
+    {
+      "filename": "pacific_northwest_5.mp3",
+      "region": "Pacific Northwest",
+      "xc_id": "XC025",
+      "recorder": "Sample Recording",
+      "location": "Cascade Range, WA",
+      "quality": "A"
+    },
+    {
+      "filename": "southern_california_1.mp3",
+      "region": "Southern California",
+      "xc_id": "XC031",
+      "recorder": "Sample Recording",
+      "location": "Griffith Park, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "southern_california_2.mp3",
+      "region": "Southern California",
+      "xc_id": "XC032",
+      "recorder": "Sample Recording",
+      "location": "Torrey Pines, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "southern_california_3.mp3",
+      "region": "Southern California",
+      "xc_id": "XC033",
+      "recorder": "Sample Recording",
+      "location": "Palos Verdes, CA",
+      "quality": "B"
+    },
+    {
+      "filename": "southern_california_4.mp3",
+      "region": "Southern California",
+      "xc_id": "XC034",
+      "recorder": "Sample Recording",
+      "location": "Santa Monica Mountains, CA",
+      "quality": "A"
+    },
+    {
+      "filename": "southern_california_5.mp3",
+      "region": "Southern California",
+      "xc_id": "XC035",
+      "recorder": "Sample Recording",
+      "location": "Laguna Beach, CA",
+      "quality": "B"
+    },
+    {
+      "filename": "rocky_mountain_1.mp3",
+      "region": "Rocky Mountain",
+      "xc_id": "XC041",
+      "recorder": "Sample Recording",
+      "location": "Rocky Mountain NP, CO",
+      "quality": "A"
+    },
+    {
+      "filename": "rocky_mountain_2.mp3",
+      "region": "Rocky Mountain",
+      "xc_id": "XC042",
+      "recorder": "Sample Recording",
+      "location": "Yellowstone, WY",
+      "quality": "A"
+    },
+    {
+      "filename": "rocky_mountain_3.mp3",
+      "region": "Rocky Mountain",
+      "xc_id": "XC043",
+      "recorder": "Sample Recording",
+      "location": "Grand Teton, WY",
+      "quality": "B"
+    },
+    {
+      "filename": "rocky_mountain_4.mp3",
+      "region": "Rocky Mountain",
+      "xc_id": "XC044",
+      "recorder": "Sample Recording",
+      "location": "Wasatch Range, UT",
+      "quality": "A"
+    },
+    {
+      "filename": "rocky_mountain_5.mp3",
+      "region": "Rocky Mountain",
+      "xc_id": "XC045",
+      "recorder": "Sample Recording",
+      "location": "San Juan Mountains, CO",
+      "quality": "A"
+    }
+  ]
+}
